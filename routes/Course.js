@@ -34,7 +34,7 @@ const {
   createSubSection,
   updateSubSection,
   deleteSubSection,
-} = require("../controller/Subsection");
+} = require("../controller/SubSection");
 
 // Rating Controllers Import
 const {
